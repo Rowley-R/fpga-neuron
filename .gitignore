@@ -1,2 +1,4 @@
 obj_*/
 *.vcd
+.venv/
+data/
